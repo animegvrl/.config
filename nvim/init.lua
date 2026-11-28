@@ -18,7 +18,7 @@ vim.opt.fixendofline = true
 vim.opt.termguicolors = true
 vim.api.nvim_set_hl(0, "Normal", { bg = "#000000" })
 
-vim.opt.colorcolumn = "100"
+vim.opt.colorcolumn = "80"
 vim.cmd [[highlight ColorColumn guibg=#ff0000 ctermbg=NONE]]
 
 vim.lsp.config('ts_ls', {
