@@ -24,7 +24,7 @@ alias zed="zeditor"
 alias et="editerm"
 alias lg="lazygit"
 
-alias ssha="ssh-add -t 15m ~/.ssh/id_ed25519_animegirl"
+alias ssha='eval $(ssh-agent) && ssh-add -t 15m ~/.ssh/id_ed25519_animegirl'
 
 alias todo="nvim ~/Documents/md/mainichi.md"
 alias ltodo="nvim ~/Documents/md/linux.md"
