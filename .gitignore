@@ -1,5 +1,4 @@
 nixos-config/
-librewolf/
 lutris/*
 !lutris/lutris.conf
 !lutris/runners/
@@ -7,6 +6,28 @@ QtProject.conf
 OpenTabletDriver/Logs/
 dconf/
 bruno/
+Audacity/
+Proton/
+QDirStat/
+Syncplay/
+VeraCrypt/
+audacity/
+audacity4/
+btop/
+chromium/
+fluxer/
+gajim/
+lact/
+photocraft/
+pulse/
+rclone/
+rncbc.org/
+simplex/
+torbrowser/
 
+Mumble/
+
+librewolf/
+thunderbird/
 obs-studio/
 vesktop/
